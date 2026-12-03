@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/MortzArt/coin-flip.git
-    commit_sha: 403a9816e3693656aa637820b911dd6f0e827940
+    commit_sha: 68a90a70c17cd9c73bafa9777497a9a2c3b7d36d
 category: utilities
 short_description: Flip a coin, roll a die or draw a number, with smooth animations.
 description: "Hold Start to get ready, let go to throw. Turn the wheel to pick the mode. Coin mode flips a gold-and-silver coin that spins across the display and lands on HEADS or TAILS. Dice mode shakes a die, throws it against the wall and lets it settle on 1 to 6. Number mode spins a lottery ball and draws a number from 1 to any end you choose: press the wheel, turn it to set the end (up to 9999), press again. The back display shows the result large, a picture of it and your last eight throws."
